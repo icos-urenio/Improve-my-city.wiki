@@ -1,4 +1,4 @@
-# ImproveMyCity Requirements
+# Requirements
 ImproveMyCity is a Joomla! based component and its requirements are limited to:
 
 * Joomla! 2.5.x running on web server (versions 1.6.x and 1.7.x are also compatible but v2.5.x is suggested for security reasons) 
