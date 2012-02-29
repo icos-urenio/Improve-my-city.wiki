@@ -19,6 +19,7 @@ ImpoveMyCity is an open source application that enables residents to report loca
 * Community Mailing List
 * Support Forum
 * [Changelog](wiki/Changelog)
+* [Roadmap](wiki/Roadmap)
 
 ## ImproveMyCity for Developers
 * Developers Blog
