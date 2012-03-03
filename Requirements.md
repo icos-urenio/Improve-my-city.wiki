@@ -7,5 +7,9 @@ ImproveMyCity is a Joomla! based component and its requirements are limited to:
 
 * ImproveMyCity creates 4 database tables that automatically dropped if component is uninstalled 
 
+* It is suggested (but not required) to download map-icons for your categories (displayed on map) from [Nicolas Mollet map icons collection](http://mapicons.nicolasmollet.com)
 
-It is suggested (but not required) to download map-icons for your categories (displayed on map) from [Nicolas Mollet map icons collection](http://mapicons.nicolasmollet.com)
+## Requirements for Joomla 2.5.x, 1.7.x and 1.6.x
+
+
+
