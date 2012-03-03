@@ -9,7 +9,7 @@ ImpoveMyCity is an open source application that enables residents to report loca
 * [Requirements](wiki/Requirements)
 
 ## Getting Started
-* [Download the Latest Release](downloads)
+* [Download section](downloads)
 * [Install](wiki/Installation-Guide) ImproveMyCity
 * Follow the [User Guide](wiki/User-Guide)
 * Try [Troubleshooting Common Problems and Solutions](wiki/Troubleshooting)
