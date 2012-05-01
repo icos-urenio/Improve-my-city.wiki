@@ -8,7 +8,7 @@ Improve my city is a Joomla 2.5.x compatible component, thus is following the st
 That's all.
 
 ## Next Steps
-You need to define your categories first 
+###Define your categories first 
 * **Step 1**: Hover over Components -> Improve my city -> Issue Categories
 * **Step 2**: Click on New
 * **Step 3**: Set title and alias
