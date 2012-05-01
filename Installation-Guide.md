@@ -13,7 +13,7 @@ That's all.
 * **Step 2**: Click on New
 * **Step 3**: Set title and alias
 * **Step 4**: Optional. On "Basic Options" group, you can set an image to act as map icon (if you don't set an image the default red marker will be used)
-* **Step 5**: Optional. On "Basic Options" group, you can set at notes, various emails - separated with ";". These mails will receive a notification when a user submits a new issue to the specific category.
+* **Step 5**: Optional. On "Basic Options" group, you can set at notes, various emails - separated with ";". These mails will receive a notification when users submit a new issue to the specific category.
 
 ###Define a menu pointing to the component
 
