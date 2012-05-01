@@ -8,14 +8,14 @@ Improve my city is a Joomla 2.5.x compatible component, thus is following the st
 That's all.
 
 ## Next Steps
-###Define your categories first 
+###Define your categories
 * **Step 1**: Hover over Components -> Improve my city -> Issue Categories
 * **Step 2**: Click on New
 * **Step 3**: Set title and alias
 * **Step 4**: Optional. On "Basic Options" group, you can set an image to act as map icon (if you don't set an image the default red marker will be used)
 * **Step 5**: Optional. On "Basic Options" group, you can set at notes, various emails - separated with ";". These mails will receive a notification when a user submits a new issue to the specific category.
 
-You need to define a menu to point to the component
+###Define a menu pointing to the component
 
 * **Step 1**: In the top menu, hover over your menu of preference and click "Add new menu item"
 * **Step 2**: On Menu Item Type click "Select"
