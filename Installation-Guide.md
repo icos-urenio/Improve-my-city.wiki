@@ -27,5 +27,6 @@ That's all.
 * In the top menu under components click on "Improve My City"
 * On main components toolbar click on the "Options" button
 * A popup will appear with "Improve My City" settings categorized with tabs 
+* Set your preferences and save
 
 Please note: It is suggested not to display modules on the side of the component and give maximum space width to the component itself for better results
