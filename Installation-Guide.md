@@ -22,4 +22,10 @@ That's all.
 * **Step 3**: A modal window will appear. Find under "Improvemycity" header the "ImproveMyCity: Default List view" and click on it
 * **Step 4**: Complete the rest of the information (Title, alias, etc)
 
+###Set your preferences on global settings
+* Make sure you have the appropriate administrator rights to access components settings
+* In the top menu under components click on "Improve My City"
+* On main components toolbar click on the "Options" button
+* A popup will appear with "Improve My City" settings categorized with tabs 
+
 Please note: It is suggested not to display modules on the side of the component and give maximum space width to the component itself for better results
