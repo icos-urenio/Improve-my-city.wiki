@@ -17,7 +17,7 @@ ImpoveMyCity is an open source application that enables residents to report loca
 ## Support
 * [Troubleshooting Common Problems and Solutions](wiki/Troubleshooting)
 * [Community Mailing List](https://groups.google.com/group/impovemycity)
-* Support Forum
+* [Support Forum](https://groups.google.com/forum/?fromgroups#!forum/impovemycity)
 * [Changelog](wiki/Changelog)
 * [Roadmap](wiki/Roadmap)
 
