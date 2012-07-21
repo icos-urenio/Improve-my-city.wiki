@@ -1,0 +1,1 @@
+Improve my city is using the Twitter Bootstrap framework. In addition, it is affected by the css rules of the Joomla theme.  However, there are some additional css rules that give the 
