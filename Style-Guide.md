@@ -1,1 +1,1 @@
-Improve my city is using the Twitter Bootstrap framework. In addition, it is affected by the css rules of the Joomla theme.  However, there are some additional css rules that give the 
+ImproveMyCity is using the Twitter Bootstrap framework. In addition, it is affected by the css rules of the Joomla theme.  However, there are some special css rules that are responsible for the structure and appearance of the component. The following figures present the structure of the pages that are created by the component.
