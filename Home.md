@@ -13,7 +13,7 @@ ImpoveMyCity is an open source application that enables residents to report loca
 * [Install](wiki/Installation-Guide) ImproveMyCity or [upgrade](wiki/Upgrading-ImroveMyCity) an existing installation
 * Follow the [User Guide](wiki/User-Guide)
 * [Use ImproveMyCity in your language](wiki/Localisation)
-* Change the look and feel of the component by using the [Style Guide]((wiki/Style-Guide)
+* Change the look and feel of the component by using the [Style Guide](wiki/Style-Guide)
 * Try [Troubleshooting Common Problems and Solutions](wiki/Troubleshooting)
 
 ## Support
