@@ -23,5 +23,5 @@ ImpoveMyCity is an open source application that enables residents to report loca
 
 ## ImproveMyCity for Developers
 * Developers Blog
-* Code Repository
-* Bug Tracker and To-Do List
+* [Code Repository](https://github.com/icos-urenio/Improve-my-city)
+* [Bug Tracker and To-Do List](https://github.com/icos-urenio/Improve-my-city/issues)
