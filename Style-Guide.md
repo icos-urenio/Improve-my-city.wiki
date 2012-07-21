@@ -1,4 +1,4 @@
-ImproveMyCity is using the [Twitter Bootstrap](http://twitter.github.com/bootstrap/) framework. In addition, it is affected by the css rules of the Joomla theme.  However, there are some special css rules that are responsible for the structure and appearance of the component. The following figures present the structure of the pages that are created by the component. In the end of the page the component's special stylesheet is included.
+ImproveMyCity is using the [Twitter Bootstrap](http://twitter.github.com/bootstrap/) framework. In addition, it is affected by the css rules of the Joomla theme.  However, there are some special css rules that are responsible for the structure and appearance of the component. These styles can be found at **[improvemycity.css]**(https://github.com/icos-urenio/Improve-my-city/blob/master/site/css/improvemycity.css) The following figures present the structure of the pages that are created by the component.
 
 ## Structure of the Issues List (ImproveMyCity Homepage)
 
@@ -13,3 +13,7 @@ ImproveMyCity is using the [Twitter Bootstrap](http://twitter.github.com/bootstr
 
 ### Issue structure (continued)
 ![Issue structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-4.png)
+
+## Structure of the Single Issue Page
+
+## Structure of the Reporting New Issue Page
