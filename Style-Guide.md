@@ -11,5 +11,5 @@ ImproveMyCity is using the [Twitter Bootstrap](http://twitter.github.com/bootstr
 ### Issue structure
 ![Issue structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-3.png)
 
-### Issue structure (more detailed)
+### Issue structure (continued)
 ![Issue structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-4.png)
