@@ -3,10 +3,10 @@ ImproveMyCity is using the [Twitter Bootstrap](http://twitter.github.com/bootstr
 ## Structure of the Issues List (ImproveMyCity Homepage)
 
 ### Main elements
-![Main elements](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-1.png)
+![Main elements](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-1_new.png)
 
 ###Content structure
-![Content structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-2.png)
+![Content structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-2_new.png)
 
 ### Issue structure
 ![Issue structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-3.png)
@@ -15,5 +15,6 @@ ImproveMyCity is using the [Twitter Bootstrap](http://twitter.github.com/bootstr
 ![Issue structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide-4.png)
 
 ## Structure of the Single Issue Page
+![Single Issue Page structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide_issue_page-1.png)
 
-## Structure of the Reporting New Issue Page
+![Single Issue Page structure](http://smartcityapps.urenio.org/assets/imc/images/imc_style_guide_issue_page-2.png)
