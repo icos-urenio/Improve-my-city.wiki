@@ -7,6 +7,7 @@ ImpoveMyCity is an open source application that enables residents to report loca
 * [ImpoveMyCity Homepage](http://smartcityapps.urenio.org/improve-my-city_en.html)
 * [Features](wiki/Features)
 * [Requirements](wiki/Requirements)
+* [Demo](http://smartcitydemos.urenio.org/)
 
 ## Getting Started
 * [Download the application](downloads)
