@@ -10,6 +10,7 @@ ImpoveMyCity is an open source application that enables residents to report loca
 
 ## Getting Started
 * [Download the application](downloads)
+* [Download the ImproveMyCity Template](https://github.com/icos-urenio/ImproveMyCity-Template)(optional)
 * [Install](wiki/Installation-Guide) ImproveMyCity or [upgrade](wiki/Upgrading-ImroveMyCity) an existing installation
 * Follow the [User Guide](wiki/User-Guide)
 * [Use ImproveMyCity in your language](wiki/Localisation)
