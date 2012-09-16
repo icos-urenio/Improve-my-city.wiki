@@ -3,7 +3,7 @@
 Application's default language is English. However, it's a piece of cake to use in in other languages. Just follow the next steps:
 
 1. Visit [ImproveMyCity in Transifex](https://www.transifex.com/projects/p/improvemycity/) and download the available translations
-2. If there is't a translation for your language you should translate the following 3 files:
+2. If there isn't a translation for your language you should translate the following 3 files:
 
    site/language/en-GB.com_improvemycity.ini
 
