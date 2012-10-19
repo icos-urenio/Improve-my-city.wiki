@@ -49,8 +49,8 @@ The code is taken from http://www.androidsnippets.com/encrypt-decrypt-between-an
 
 	class MCrypt
 	{
-			private $iv  = '1234567890123456'; 
-			private $key = '1234567890123456'; 
+			private $iv  = '1270923140017418'; 
+			private $key = '1270923140017418'; 
 
 			function __construct()
 			{
@@ -107,4 +107,3 @@ The code is taken from http://www.androidsnippets.com/encrypt-decrypt-between-an
 	$encrypted_password = $mcrypt->encrypt($password);
 
 Having encrypted_password you can pass it over to the API and take advantage of the complete functionality of Improve-my-city to your application either it's on PHP, Java, C++, Python and whatever language supports HTTP requests and JSON handling for the responses. 
-
