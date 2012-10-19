@@ -1,4 +1,3 @@
-# IMC API in a nutshell
 You can refer to this page for a complete API reference of Improve-my-city
 
 Following the latest trend of application interoperability, Improve-My-City introduced a complete functionality wrapping around its core features and elements in the form of RESTful services. Simple speaking, Improve-my-city has its own Application Programming Interface (API) to be used by 3rd party developers.
