@@ -28,8 +28,8 @@ ImpoveMyCity is an open source application that enables residents to report loca
 * [Roadmap](wiki/Roadmap)
 
 ## ImproveMyCity for Developers
-* [Improve-my-city API reference](https://github.com/icos-urenio/Improve-my-city/wiki/Improve-my-city-API)
-* Developers Blog
+* [Improve-my-city API reference](https://github.com/icos-urenio/Improve-My-City/wiki/Improve-my-city-API)
+* [Developers Blog](http://icos.urenio.org/blog/)
 * [Code Repository](https://github.com/icos-urenio/Improve-my-city)
 * [Bug Tracker and To-Do List](https://github.com/icos-urenio/Improve-my-city/issues)
 * Review ImproveMyCity on [Joomla! Extensions Directory](http://extensions.joomla.org/extensions/clients-a-communities/communities/21164)
