@@ -42,6 +42,7 @@ Also, special measures are taken for those who just want to use Improve-my-city 
 ##How to use the API KEY to encrypt your passwords
 
 Most Improve-my-city API calls take these two arguments: username which is straight forward and encrypted_password.
+
 Encrypted_password is the actual user password hashed with the API key in order to transmit GET/POST requests not with just plain text. This way, even if a hacker sniffs out the packet with a sniffer, he only get the hashed string on the actual password. It would be very difficult for him to decrypt the password without the API KEY. Below, an example of how to encrypt the password according to Improve-my-city REST API, is given in PHP:
 
 The code is taken from http://www.androidsnippets.com/encrypt-decrypt-between-android-and-php and you can refer to it for Android (java) calls as well.
