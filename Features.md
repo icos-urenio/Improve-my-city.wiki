@@ -1,5 +1,5 @@
 # Features
 
-For a full features list please visit: 
+For the full list of features please visit: 
 
 http://smartcityapps.urenio.org/improve-my-city_en.html
