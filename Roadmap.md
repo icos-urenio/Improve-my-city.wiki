@@ -9,7 +9,6 @@ Tentative roadmap with no specific dates attached yet shown below.
 V3.0
 
 1. Integration with social networks. Allow users to post issues in Facebook, Twitter and Google+ (10, 90).
-
 1. Display the top most active users according to issues submitted and number of comments. Give badges award to the most active users (47).
 
 Implement search functionality (45).
