@@ -7,8 +7,8 @@ Tentative roadmap with no specific dates attached yet shown below.
 |v3.0|It will support better backend functionality and will solve problems and issues of v2.0|
 
 V3.0
-1.  Integration with social networks. Allow users to post issues in Facebook, Twitter and Google+ (10, 90).
-2.  Display the top most active users according to issues submitted and number of comments. Give badges award to the most active users (47).
+ 1.Integration with social networks. Allow users to post issues in Facebook, Twitter and Google+ (10, 90).
+ 2.Display the top most active users according to issues submitted and number of comments. Give badges award to the most active users (47).
 3.  Implement search functionality (45).
 4.  Make the component adaptive (43).
 5.  Create user’s profile page where all user’s issues and comments are displayed.
